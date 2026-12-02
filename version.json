@@ -1,5 +1,5 @@
 {
-  "version": "1.4.2",
-  "rbz_url": "https://github.com/Vncraft/Cribbon/releases/download/v1.4.2/cribbon_v1.4.2.rbz",
-  "notes": "- Hỗ trợ tự động kiểm tra và cập nhật phiên bản mới qua GitHub."
+    "version":  "1.4.4",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.4.4/cribbon_v1.4.4.rbz",
+    "notes":  "- Cap nhat CRIBBON phien ban v1.4.4."
 }
