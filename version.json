@@ -1,5 +1,5 @@
 {
-    "version":  "1.4.8",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.4.8/cribbon_v1.4.8.rbz",
-    "notes":  "- Cap nhat CRIBBON phien ban v1.4.8."
+    "version":  "1.4.9",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.4.9/cribbon_v1.4.9.rbz",
+    "notes":  "- Tối ưu hiệu năng chống khựng khi xoay/vẽ mô hình 3D (loại bỏ cấp phát rác Ruby khi rảnh).\n- Thêm bộ đệm icon SVG giúp chuyển và dựng Tab nhanh mượt hơn.\n- Chỉ quét làm mới plugin ngoài khi có nút plugin trong cấu hình.\n- Tối ưu cập nhật giao diện khi chuyển Tab và bỏ ghi file log ra đĩa."
 }
