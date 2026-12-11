@@ -1,5 +1,5 @@
 {
-    "version":  "1.6.1",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.6.1/cribbon_v1.6.1.rbz",
-    "notes":  "- Tự động rút gọn tên nút quá dài (\"...\") theo bề rộng tối đa (mặc định 140px, chỉnh trong Cài đặt ⚙).\n- Thêm chế độ \"Ẩn chữ (Chỉ hiện Icon)\" cho từng nút hoặc nhiều nút cùng lúc (chuột phải trên Ribbon hoặc trong bảng Quản lý +).\n- Tối ưu hiệu năng: dùng bộ nhớ đệm công cụ/menu, trì hoãn ghi đĩa và cập nhật nhắc lưu file mỗi 1 phút để thao tác mượt, không khựng hình."
+    "version":  "1.7.0",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.7.0/cribbon_v1.7.0.rbz",
+    "notes":  "- Thêm bảng Quản lý Tag (Layer) trực quan trên Ribbon \u0026 menu Extensions: bật/tắt 👁 ẩn hiện Tag, tạo mới, đổi tên, xóa, đặt Active, dọn Tag trống và chuyển nhanh đối tượng đang chọn vào Tag.\n- Thêm menu chuột phải trực tiếp vào đối tượng trong vùng vẽ: \"CRIBBON: Chuyển Tag (Move Layer)\" để chuyển nhanh sang Tag có sẵn hoặc \"+ Tạo Tag mới \u0026 Chuyển vào...\".\n- Thêm hệ thống Quản lý Bản quyền Offline (ECDSA P-256 theo Mã máy HWID) trong Cài đặt (⚙ → 🔑 Bản quyền) \u0026 menu Extensions."
 }
