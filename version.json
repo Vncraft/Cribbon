@@ -1,5 +1,5 @@
 {
-    "version":  "1.7.0",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.7.0/cribbon_v1.7.0.rbz",
-    "notes":  "- Thêm bảng Quản lý Tag (Layer) trực quan trên Ribbon \u0026 menu Extensions: bật/tắt 👁 ẩn hiện Tag, tạo mới, đổi tên, xóa, đặt Active, dọn Tag trống và chuyển nhanh đối tượng đang chọn vào Tag.\n- Thêm menu chuột phải trực tiếp vào đối tượng trong vùng vẽ: \"CRIBBON: Chuyển Tag (Move Layer)\" để chuyển nhanh sang Tag có sẵn hoặc \"+ Tạo Tag mới \u0026 Chuyển vào...\".\n- Thêm hệ thống Quản lý Bản quyền Offline (ECDSA P-256 theo Mã máy HWID) trong Cài đặt (⚙ → 🔑 Bản quyền) \u0026 menu Extensions."
+    "version":  "1.7.1",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.7.1/cribbon_v1.7.1.rbz",
+    "notes":  "- Gắn trực tiếp bộ chọn Tag nhanh lên thanh Ribbon (Tab Khối \u0026 Vật liệu → Quản lý Tag): chọn Tag, bật/tắt 👁 ẩn hiện, Chuyển chọn → và tạo Tag mới (+) ngay trên Ribbon.\n- Khóa các tính năng thêm nút/Tab (+), chỉnh sửa nút (chuột phải) và Cài đặt (⚙) ở bản Dùng thử — cần kích hoạt bản quyền CRIBBON PRO để mở khóa.\n- Thêm nút trạng thái Bản quyền (🔑 Kích hoạt / ✓ PRO) ngay trên thanh Tab."
 }
