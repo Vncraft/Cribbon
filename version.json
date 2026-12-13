@@ -1,5 +1,5 @@
 {
-    "version":  "1.8.0",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.8.0/cribbon_v1.8.0.rbz",
-    "notes":  "- Hỗ trợ kích hoạt \u0026 quản lý Bản quyền Online (CRB-XXXX-XXXX-XXXX) qua Cloudflare, cho phép Gỡ máy chuyển sang PC khác và giữ Offline-Grace 14 ngày khi mất mạng.\n- Vẫn giữ tương thích 100% các máy đã kích hoạt Key Offline (CRB1-...) trước đó.\n- Gom gọn toàn bộ các mục của CRIBBON trong menu Extensions thành 1 menu con \"CRIBBON ▸\"."
+    "version":  "1.8.1",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.8.1/cribbon_v1.8.1.rbz",
+    "notes":  "- Sửa lỗi dùng 2 màn hình khiến cửa sổ SketchUp tự giãn tràn sang màn hình thứ 2 khi bấm công cụ hoặc cập nhật thanh nhanh."
 }
