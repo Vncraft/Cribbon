@@ -1,5 +1,5 @@
 {
-    "version":  "1.8.2",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.8.2/cribbon_v1.8.2.rbz",
-    "notes":  "- Bổ sung đầy đủ nút thao tác ngay trên bộ chọn Tag của thanh Ribbon: Đặt Active (★), Đổi tên (✎), Xóa Tag (🗑), Ẩn/Hiện (👁), Chuyển chọn (→), Tạo mới (+) và Mở bảng Tag (📋).\n- Sửa lỗi không xóa được Tag khi Tag đó đang được đặt làm Active (tự động chuyển Active về Untagged trước khi xóa)."
+    "version":  "1.9.0",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.9.0/cribbon_v1.9.0.rbz",
+    "notes":  "- Phân chia rõ 2 phiên bản: CRIBBON Basic (Miễn phí) \u0026 CRIBBON PRO (Kích hoạt Key).\n- CRIBBON Basic (Miễn phí): dùng 5 Tab mặc định, Quản lý Tab \u0026 Công cụ (+) thêm/xóa/sắp xếp không giới hạn Tab/Nhóm từ Toolbar plugin ngoài \u0026 Menu Extensions, đổi Lớn/Nhỏ, Sửa nhãn, Tìm kiếm nhanh (🔍), Mở nhanh file .skp (📂), Nhắc lưu file (💾), chuột phải Chuyển Tag.\n- CRIBBON PRO: mở khóa Ẩn/Hiện Menu gốc (☰), Cài đặt giao diện \u0026 Dark Mode (⚙), Gom nút thả xuống (▼), Gán phím tắt nhanh (⌨), Thanh Ghim \u0026 Dùng gần đây (📌), Ẩn chữ (Chỉ hiện Icon), Xuất/Nhập cấu hình (.json) và Quản lý Tag nâng cao trên Ribbon."
 }
