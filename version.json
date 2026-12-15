@@ -1,5 +1,5 @@
 {
-    "version":  "1.8.1",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.8.1/cribbon_v1.8.1.rbz",
-    "notes":  "- Sửa lỗi dùng 2 màn hình khiến cửa sổ SketchUp tự giãn tràn sang màn hình thứ 2 khi bấm công cụ hoặc cập nhật thanh nhanh."
+    "version":  "1.8.2",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.8.2/cribbon_v1.8.2.rbz",
+    "notes":  "- Bổ sung đầy đủ nút thao tác ngay trên bộ chọn Tag của thanh Ribbon: Đặt Active (★), Đổi tên (✎), Xóa Tag (🗑), Ẩn/Hiện (👁), Chuyển chọn (→), Tạo mới (+) và Mở bảng Tag (📋).\n- Sửa lỗi không xóa được Tag khi Tag đó đang được đặt làm Active (tự động chuyển Active về Untagged trước khi xóa)."
 }
