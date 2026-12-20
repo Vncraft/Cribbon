@@ -1,5 +1,5 @@
 {
-    "version":  "1.10.0",
-    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.10.0/cribbon_v1.10.0.rbz",
-    "notes":  "- Thêm tùy chọn \"Tự động ẩn Toolbar gốc khi mở SketchUp\" trong Cài đặt (⚙) giúp tự dọn sạch thanh công cụ của các plugin hay tự bật lại mỗi phiên mới.\n- Thêm tùy chọn \"Vị trí thanh Ribbon\" trong Cài đặt (⚙): Trên cùng (Top), Dưới cùng (Bottom), Bên trái (Cột dọc) và Bên phải (Cột dọc) — tự động chuyển sang lưới Icon 2 cột gọn gàng khi đặt dọc."
+    "version":  "1.10.1",
+    "rbz_url":  "https://github.com/Vncraft/Cribbon/releases/download/v1.10.1/cribbon_v1.10.1.rbz",
+    "notes":  "- Sửa lỗi chồng đè các nút tiện ích và tên Tab ở đầu cột khi đặt Ribbon ở bên Trái / bên Phải (Cột dọc).\n- Rút gọn tên Tab (\"...\") có Tooltip và ẩn gọn các nút phụ khi thu gọn thanh dọc."
 }
